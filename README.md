@@ -2,6 +2,9 @@
 
 An end-to-end machine learning project that predicts telecom customer churn, analyzes customer behavior, and provides retention recommendations through an interactive Streamlit application.
 
+## Live Application
+
+[Launch Customer Churn Prediction App](https://customer-churn-ml-karthik1212121.streamlit.app)
 ## Project Objective
 
 Identify customers who are likely to discontinue telecom services and help businesses make data-driven customer retention decisions.
